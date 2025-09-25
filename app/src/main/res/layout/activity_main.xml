@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondoof__1_"
+    tools:context=".MainActivity">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/imageButton4"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:scaleType="fitXY"
+            android:background="@null"
+            app:srcCompat="@drawable/reiniciar"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="294dp"
+            tools:layout_editor_absoluteY="128dp" />
+
+        <ImageButton
+            android:id="@+id/imageButton3"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:backgroundTint="#00FFFFFF"
+            android:scaleType="fitXY"
+            android:background="@null"
+            android:layout_marginTop="30dp"
+            app:srcCompat="@drawable/desordenar" />
+
+
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="70dp"
+            android:background="#FBF9F9">
+
+            <ImageButton
+                android:id="@+id/btn3_1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="165dp"
+                android:layout_marginLeft="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_3_columna_1" />
+
+            <ImageButton
+                android:id="@+id/btn4_2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="83dp"
+                android:layout_marginTop="247dp"
+                android:layout_marginBottom="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_4_columna_2" />
+
+            <ImageButton
+                android:id="@+id/btn3_3"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="165dp"
+                android:layout_marginTop="165dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_3_columna_3" />
+
+            <ImageButton
+                android:id="@+id/btn3_4"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="247dp"
+                android:layout_marginTop="165dp"
+                android:layout_marginEnd="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_3_columna_4" />
+
+            <ImageButton
+                android:id="@+id/btn4_1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="247dp"
+                android:layout_marginLeft="1dp"
+                android:layout_marginBottom="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_4_columna_1" />
+
+            <ImageButton
+                android:id="@+id/btn2_2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="83dp"
+                android:layout_marginTop="83dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_2_columna_2" />
+
+            <ImageButton
+                android:id="@+id/btn2_3"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="165dp"
+                android:layout_marginTop="83dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_2_columna_3" />
+
+            <ImageButton
+                android:id="@+id/btn2_4"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="247dp"
+                android:layout_marginTop="83dp"
+                android:layout_marginEnd="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_2_columna_4" />
+
+            <ImageButton
+                android:id="@+id/btn4_4"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="247dp"
+                android:layout_marginTop="246dp"
+                android:layout_marginBottom="1dp"
+                android:layout_marginEnd="1dp"
+                android:backgroundTint="#FFFFFF"
+                android:scaleType="fitXY"
+                android:background="@null" />
+
+            <ImageButton
+                android:id="@+id/btn3_2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="83dp"
+                android:layout_marginTop="165dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_3_columna_2" />
+
+            <ImageButton
+                android:id="@+id/btn2_1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="83dp"
+                android:layout_marginLeft="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_2_columna_1" />
+
+            <ImageButton
+                android:id="@+id/btn1_1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                android:layout_margin="1dp"
+                app:srcCompat="@drawable/fila_1_columna_1" />
+
+            <ImageButton
+                android:id="@+id/btn4_3"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="165dp"
+                android:layout_marginTop="247dp"
+                android:layout_marginBottom="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_4_columna_3" />
+
+            <ImageButton
+                android:id="@+id/btn1_2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="83dp"
+                android:layout_marginTop="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_1_columna_2" />
+
+            <ImageButton
+                android:id="@+id/btn1_3"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="165dp"
+                android:layout_marginTop="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_1_columna_3" />
+
+            <ImageButton
+                android:id="@+id/btn1_4"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="247dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="1dp"
+                android:scaleType="fitXY"
+                android:background="@null"
+                app:srcCompat="@drawable/fila_1_columna_4" />
+
+        </FrameLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+</RelativeLayout>
